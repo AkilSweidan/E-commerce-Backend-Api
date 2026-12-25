@@ -1,0 +1,11 @@
+# Environment variables and credentials
+.env
+
+# Python
+__pycache__/
+
+# Virtual environments
+.venv/
+
+# Database file
+*.db
