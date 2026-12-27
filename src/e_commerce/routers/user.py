@@ -1,4 +1,4 @@
-from fastapi import APIRouter , Body , Query , Header , Depends ,Path ,HTTPException , status 
+from fastapi import APIRouter , Body , Depends ,Path ,HTTPException , status 
 from fastapi.security import OAuth2PasswordBearer , OAuth2PasswordRequestForm
 from e_commerce.database.connection import get_session
 from sqlmodel import Session , select , update
@@ -8,7 +8,6 @@ from e_commerce.database.schema import Users
 from  pwdlib import PasswordHash
 import jwt
 from jwt.exceptions import InvalidTokenError
-from dotenv import load_dotenv
 import os
 from datetime import timedelta , UTC 
 import datetime

@@ -29,6 +29,7 @@ class Products(SQLModel , table = True ) :
     price : Decimal = Field(nullable= False) 
     stock: int = Field(default=0, ge=0)
     category_id : int = Field(foreign_key= "categories.id" , nullable= False)
+    seller_id: int = Field(foreign_key="users.id",nullable=False)
 
 
 class Carts(SQLModel , table = True) : 
