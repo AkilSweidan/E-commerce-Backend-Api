@@ -4,7 +4,6 @@ from sqlmodel import Session , select , update , delete
 from pydantic import BaseModel , NameEmail  , Field 
 from typing import Annotated
 from decimal import Decimal
-from sqlmodel import Session , select , update , insert
 from e_commerce.database.schema import Products , Users
 from e_commerce.routers.user import get_current_user , CurrentUser
 

@@ -20,7 +20,8 @@ class Users(SQLModel , table =True) :
 class Categories(SQLModel , table= True) : 
     id: int | None = Field(default=None, primary_key=True)
     name : str = Field(nullable= False)
-    description : str = Field()
+    description : str = Field(default= None)
+    seller_id: int | None = Field(foreign_key="users.id" , default= None)
 
 
 class Products(SQLModel , table = True ) : 
